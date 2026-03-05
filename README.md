@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Suhani 👋
 
-<!--
-**suhanicodes-1111/suhanicodes-1111** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BTech CSE (Data Science) student  
+📍 Vellore Institute of Technology, Chennai  
+💻 Passionate about Data Science and Machine Learning 
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- Data Analysis
+- Machine Learning
+- SQL
+- HTML
+- Java
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+🔹 Electricity Theft & Wastage Detection  
+🔹 Student Performance Prediction  
+
+## Tools
+- Pandas
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- VS Code
+
+## Currently Learning
+- Machine Learning
+- Data Visualization
+- Python for Data Science
+- Web Dev
