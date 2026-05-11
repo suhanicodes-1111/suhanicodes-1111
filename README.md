@@ -15,6 +15,7 @@
 ## Projects
 🔹 Electricity Theft & Wastage Detection  
 🔹 Student Performance Prediction  
+🔹 E-Voting System
 
 ## Tools
 - Pandas
@@ -22,6 +23,7 @@
 - Seaborn
 - Scikit-learn
 - VS Code
+- PHP
 
 ## Currently Learning
 - Machine Learning
